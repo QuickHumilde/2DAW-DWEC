@@ -6,11 +6,20 @@
     <title>Formulario 1</title>
     <style>
         .cDiv{
-            background-color: red;
+            background-color: orange;
+            border: 1px solid black;
             padding: 20px;
         }
         .cForm {
             background-color: olive;
+            border: 1px solid black;
+            padding: 1rem;
+        }
+
+        .error{
+            color: red;
+            font-size: 20px;
+            font-weight: bold;
         }
     </style>
 </head>
@@ -22,11 +31,11 @@
 
             <br><br>
             <label for="idTexto">Texto: </label>
-            <input type="text" id="idTexto" name="nTexto" required>
+            <input type="text" id="idTexto" name="nTexto">
 
             <br><br>
             <label for="idEmail">Email: </label>
-            <input type="email" id="idEmail" name="nEmail" required>
+            <input type="email" id="idEmail" name="nEmail">
 
             <br><br>
             <button type="submit" id="btnEnviar" value="Clic para enviar">Boton de subida</button>
